@@ -1,26 +1,26 @@
 class Jwtd < Formula
   desc "Decode and pretty-print JSON Web Tokens with syntax highlighting"
   homepage "https://github.com/webcodr/jwtd"
-  version "5.5.0"
+  version "5.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/webcodr/jwtd/releases/download/v5.5.0/jwtd-darwin-arm64.tar.gz"
-      sha256 "abf60aa01dacaff0afaeb593616473261cf137c1efb185fa8c248ec81879ded2"
+      url "https://github.com/webcodr/jwtd/releases/download/v5.6.0/jwtd-darwin-arm64.tar.gz"
+      sha256 "49f4b00ebba3dea6f949d0f18be71a53d62ed074d857d476fdd518a265d49e67"
     else
-      url "https://github.com/webcodr/jwtd/releases/download/v5.5.0/jwtd-darwin-amd64.tar.gz"
-      sha256 "b06a62b149faef78a3cc1aa8417fe6cc62530b1fc15dc76fc77fc93767725e71"
+      url "https://github.com/webcodr/jwtd/releases/download/v5.6.0/jwtd-darwin-amd64.tar.gz"
+      sha256 "82fe2619c3c9be8e608038e28a2541974dd1fb8d07e5500bea65096b12ae69fe"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/webcodr/jwtd/releases/download/v5.5.0/jwtd-linux-arm64.tar.gz"
-      sha256 "fb736fc3d7e6b1baf96eceb81277567cdd64ddd4613b608e51204387b9eb01ed"
+      url "https://github.com/webcodr/jwtd/releases/download/v5.6.0/jwtd-linux-arm64.tar.gz"
+      sha256 "c9b6632716ea806c11eb186a3f6617b522ed255fc9201e984e9ae6f4a2b43401"
     else
-      url "https://github.com/webcodr/jwtd/releases/download/v5.5.0/jwtd-linux-amd64.tar.gz"
-      sha256 "66ad0397b03010e3b66aa9be7fa78a24c786bc695c32f9e4065a079ea34021b0"
+      url "https://github.com/webcodr/jwtd/releases/download/v5.6.0/jwtd-linux-amd64.tar.gz"
+      sha256 "5ebf8d7836a477a7172ac736e90b688a2b8e9a52dd75fa7db79a90565e7a1f27"
     end
   end
 
